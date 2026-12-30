@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المحاميان عبد الله وهيب العمري وسعيد أسعد النواصره | مكتب محاماة واستشارات قانونية</title>
+  <meta name="description" content="مكتب المحاميان عبد الله وهيب العمري وسعيد أسعد النواصره للمحاماة والاستشارات القانونية في إربد – الدفاع الجنائي، القضايا المدنية والتجارية، الشرعية، والشركات." />
+  <meta property="og:title" content="المحاميان عبد الله وهيب العمري وسعيد أسعد النواصره" />
+  <meta property="og:description" content="محاماة واستشارات قانونية وتمثيل قضائي في المملكة الأردنية الهاشمية – إربد." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy-950: #040b16;
+      --navy-900: #09172e;
+      --navy-800: #11274a;
+      --gold-600: #a87f2b;
+      --gold-500: #c89d3c;
+      --gold-400: #e5c372;
+      --gold-100: #fbf3dc;
+      --ivory: #f5f4ef;
+      --surface: #ffffff;
+      --ink: #0f1a2c;
+      --muted: #526075;
+      --line: rgba(200, 157, 60, 0.34);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: "Cairo", Tahoma, Arial, sans-serif;
+      background: var(--ivory);
+      color: var(--ink);
+      line-height: 1.85;
+      overflow-x: hidden;
+    }
+
+    /* شريط علوي متحرك من اليسار إلى اليمين */
+    .ticker {
+      background: var(--navy-950);
+      border-bottom: 1px solid var(--line);
+      color: var(--gold-400);
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 11px 0;
+      font-size: 0.9rem;
+      font-weight: 700;
+      direction: ltr;
+    }
+
+    .ticker-track {
+      display: inline-flex;
+      width: max-content;
+      animation: tickerLTR 34s linear infinite;
+      will-change: transform;
+    }
+
+    .ticker:hover .ticker-track { animation-play-state: paused; }
+
+    .ticker-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 48px;
+      padding-right: 48px;
+      direction: rtl;
+    }
+
+    .ticker-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .diamond {
+      width: 8px;
+      height: 8px;
+      background: var(--gold-500);
+      transform: rotate(45deg);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    @keyframes tickerLTR {
+      0% { transform: translate3d(-50%, 0, 0); }
+      100% { transform: translate3d(0, 0, 0); }
+    }
+
+    /* شريط التنقل */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(4, 11, 22, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .brand img {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: #fff;
+      padding: 2px;
+      object-fit: contain;
+      border: 2px solid var(--gold-400);
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 0.98rem;
+      color: var(--gold-400);
+      line-height: 1.25;
+    }
+
+    .brand-text small {
+      color: #cbd5e1;
+      font-size: 0.78rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible { color: var(--gold-400); outline: none; }
+
+    /* الواجهة الفخمة */
+    .hero {
+      position: relative;
+      background:
+        radial-gradient(ellipse at 18% 15%, rgba(229, 195, 114, 0.16), transparent 45%),
+        radial-gradient(ellipse at 85% 80%, rgba(17, 39, 74, 0.92), transparent 55%),
+        linear-gradient(155deg, var(--navy-950) 0%, var(--navy-900) 55%, var(--navy-800) 100%);
+      color: #fff;
+      padding: 84px 24px 104px;
+      border-bottom: 4px solid var(--gold-500);
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(200, 157, 60, 0.1);
+      color: var(--gold-400);
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: "Amiri", serif;
+      font-size: clamp(2.15rem, 4.3vw, 3.35rem);
+      line-height: 1.24;
+      margin-bottom: 18px;
+      text-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero h1 span {
+      background: linear-gradient(90deg, var(--gold-400), #fff1c2, var(--gold-500));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      color: #d6dfeb;
+      font-size: 1.07rem;
+      max-width: 660px;
+      margin-bottom: 30px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: 9px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.96rem;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-400) 0%, var(--gold-500) 55%, var(--gold-600) 100%);
+      color: var(--navy-950);
+      box-shadow: 0 12px 28px rgba(200, 157, 60, 0.28);
+    }
+
+    .btn-outline {
+      border: 1.5px solid var(--navy-900);
+      color: var(--navy-900);
+      background: transparent;
+    }
+
+    .btn-outline:hover { background: rgba(9, 23, 46, 0.05); }
+
+    .seal-card {
+      position: relative;
+      background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 36px 26px;
+      text-align: center;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .seal-frame {
+      width: 228px;
+      height: 228px;
+      border-radius: 50%;
+      background: #fff;
+      padding: 10px;
+      border: 3px solid var(--gold-400);
+      outline: 2px solid rgba(229, 195, 114, 0.35);
+      outline-offset: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .seal-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+
+    /* شريط القيم */
+    .pillars-bar {
+      max-width: 1200px;
+      margin: -42px auto 0;
+      padding: 0 24px;
+      position: relative;
+      z-index: 15;
+    }
+
+    .pillars-grid {
+      background: var(--surface);
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      box-shadow: 0 20px 45px rgba(4, 11, 22, 0.12);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      overflow: hidden;
+    }
+
+    .pillar {
+      padding: 24px 20px;
+      text-align: center;
+      border-inline-end: 1px solid #e8edf4;
+    }
+
+    .pillar:last-child { border-inline-end: none; }
+
+    .pillar strong {
+      display: block;
+      color: var(--navy-900);
+      font-size: 1.22rem;
+      font-weight: 800;
+    }
+
+    .pillar span { color: var(--muted); font-size: 0.9rem; }
+
+    /* الأقسام */
+    section {
+      max-width: 1200px;
+      margin: 78px auto;
+      padding: 0 24px;
+    }
+
+    .heading {
+      text-align: center;
+      margin-bottom: 42px;
+    }
+
+    .heading .tag {
+      color: var(--gold-600);
+      font-weight: 800;
+      font-size: 0.85rem;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .heading h2 {
+      font-family: "Amiri", serif;
+      font-size: 2.3rem;
+      color: var(--navy-900);
+    }
+
+    .divider {
+      width: 110px;
+      height: 2px;
+      margin: 14px auto 0;
+      background: linear-gradient(90deg, transparent, var(--gold-500), transparent);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 26px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 30px;
+      border: 1px solid #e6ebf2;
+      border-top: 4px solid var(--navy-900);
+      box-shadow: 0 12px 30px rgba(9, 23, 46, 0.05);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-top-color: var(--gold-500);
+      box-shadow: 0 20px 42px rgba(9, 23, 46, 0.1);
+    }
+
+    .chip {
+      display: inline-block;
+      background: var(--gold-100);
+      color: var(--navy-900);
+      border: 1px solid rgba(168, 127, 43, 0.25);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      color: var(--navy-900);
+      font-size: 1.26rem;
+      margin-bottom: 10px;
+    }
+
+    .card p { color: var(--muted); font-size: 0.96rem; }
+
+    .partner-foot {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid #eef2f7;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .phone {
+      font-weight: 800;
+      color: var(--navy-900);
+      direction: ltr;
+      margin-inline-end: auto;
+    }
+
+    .btn-sm {
+      padding: 8px 13px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.85rem;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .btn-navy { background: var(--navy-900); color: var(--gold-400); }
+    .btn-copy { background: #eef2f7; color: var(--navy-900); }
+    .btn-wa { background: #146c43; color: #fff; }
+
+    /* بانر الفخامة / المنهجية */
+    .ethos {
+      background: linear-gradient(145deg, var(--navy-950), var(--navy-800));
+      color: #fff;
+      border-radius: 22px;
+      padding: 44px 34px;
+      border: 1px solid var(--line);
+      box-shadow: 0 24px 55px rgba(4, 11, 22, 0.22);
+    }
+
+    .ethos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 24px;
+      margin-top: 24px;
+    }
+
+    .ethos-item {
+      border-inline-start: 3px solid var(--gold-400);
+      padding-inline-start: 16px;
+    }
+
+    .ethos-item strong {
+      display: block;
+      color: var(--gold-400);
+      font-size: 1.08rem;
+      margin-bottom: 6px;
+    }
+
+    .ethos-item p { color: #d6dfeb; font-size: 0.93rem; }
+
+    /* التواصل والعنوان */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 28px;
+    }
+
+    .panel {
+      background: var(--surface);
+      border-radius: 18px;
+      padding: 34px;
+      border: 1px solid #e6ebf2;
+      box-shadow: 0 14px 34px rgba(9, 23, 46, 0.06);
+    }
+
+    .panel h3 {
+      color: var(--navy-900);
+      font-size: 1.32rem;
+      margin-bottom: 18px;
+    }
+
+    .field { margin-bottom: 14px; }
+    .field label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 9px;
+      border: 1px solid #cbd5e1;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: #fafbfd;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--gold-500);
+      background: #fff;
+    }
+
+    .info-item {
+      padding: 14px 0;
+      border-bottom: 1px solid #eef2f6;
+    }
+
+    .info-item:last-of-type { border-bottom: none; }
+    .info-item strong { display: block; color: var(--navy-900); font-size: 0.92rem; }
+    .info-item span { color: var(--muted); font-size: 0.96rem; }
+
+    .notice {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border-radius: 10px;
+      background: #f8f7f2;
+      border-inline-start: 4px solid var(--gold-500);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    footer {
+      background: var(--navy-950);
+      color: #cbd5e1;
+      border-top: 4px solid var(--gold-500);
+      padding: 34px 24px;
+      text-align: center;
+      font-size: 0.92rem;
+    }
+
+    footer strong { color: var(--gold-400); }
+
+    .to-top {
+      position: fixed;
+      bottom: 22px;
+      left: 22px;
+      z-index: 70;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold-400);
+      background: var(--navy-950);
+      color: var(--gold-400);
+      font-size: 1.1rem;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .to-top.show {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .to-top:hover { transform: translateY(-3px); }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 80;
+      background: var(--navy-950);
+      color: var(--gold-400);
+      border: 1px solid var(--gold-500);
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: 0.2s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 920px) {
+      .hero-inner, .contact-grid { grid-template-columns: 1fr; }
+      .seal-card { order: -1; padding: 26px 20px; }
+      .seal-frame { width: 185px; height: 185px; }
+      .pillar { border-inline-end: none; border-bottom: 1px solid #e8edf4; }
+      .pillar:last-child { border-bottom: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- شريط متحرك -->
+  <div class="ticker" aria-label="شريط إعلانات المكتب">
+    <div class="ticker-track">
+      <div class="ticker-group">
+        <div class="ticker-item"><span class="diamond"></span> المحامي الأستاذ عبد الله وهيب العمري &amp; المحامي الأستاذ سعيد أسعد النواصره</div>
+        <div class="ticker-item"><span class="diamond"></span> دفاع جنائي وتمثيل جزائي أمام كافة المحاكم الأردنية</div>
+        <div class="ticker-item"><span class="diamond"></span> قضايا مدنية وتجارية وشرعية وتأسيس شركات وعقود</div>
+        <div class="ticker-item"><span class="diamond"></span> إربد – الحي الشرقي – دوار الدرة – مجمع مرجان التجاري – الطابق 3 – مكتب 4</div>
+        <div class="ticker-item"><span class="diamond"></span> سرية تامة • رصانة مهنية • متابعة حثيثة</div>
+      </div>
+      <div class="ticker-group" aria-hidden="true">
+        <div class="ticker-item"><span class="diamond"></span> المحامي الأستاذ عبد الله وهيب العمري &amp; المحامي الأستاذ سعيد أسعد النواصره</div>
+        <div class="ticker-item"><span class="diamond"></span> دفاع جنائي وتمثيل جزائي أمام كافة المحاكم الأردنية</div>
+        <div class="ticker-item"><span class="diamond"></span> قضايا مدنية وتجارية وشرعية وتأسيس شركات وعقود</div>
+        <div class="ticker-item"><span class="diamond"></span> إربد – الحي الشرقي – دوار الدرة – مجمع مرجان التجاري – الطابق 3 – مكتب 4</div>
+        <div class="ticker-item"><span class="diamond"></span> سرية تامة • رصانة مهنية • متابعة حثيثة</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- شريط التنقل -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <img src="logo.jpg" alt="شعار المكتب" />
+        <div class="brand-text">
+          <strong>العمري والنواصره للمحاماة</strong>
+          <small>استشارات قانونية وتمثيل قضائي</small>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#partners">الشركاء</a>
+        <a href="#practice">الاختصاصات</a>
+        <a href="#ethos">منهجيتنا</a>
+        <a href="#contact">التواصل والموقع</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- الواجهة الرئيسية -->
+  <header class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <div class="kicker"><span class="diamond"></span> المملكة الأردنية الهاشمية • إربد</div>
+        <h1>المحاميان <span>عبد الله وهيب العمري</span><br />و<span>سعيد أسعد النواصره</span></h1>
+        <p>
+          شراكة قانونية راسخة تُعنى بالدفاع الجنائي، والتقاضي المدني والتجاري، والأحوال الشخصية، وصياغة العقود وتمثيل الشركات بمعايير مهنية رفيعة وسرية مطلقة.
+        </p>
+        <div class="actions">
+          <a href="#contact" class="btn btn-gold">حجز استشارة قانونية</a>
+        </div>
+      </div>
+
+      <div class="seal-card">
+        <div class="seal-frame">
+          <img src="logo.jpg" alt="شعار المحاميان عبد الله وهيب العمري وسعيد أسعد النواصره" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- شريط القيم -->
+  <div class="pillars-bar">
+    <div class="pillars-grid">
+      <div class="pillar">
+        <strong>قانون جنائي</strong>
+        <span>جنايات • جنح • تحقيقات</span>
+      </div>
+      <div class="pillar">
+        <strong>تمثيل قضائي</strong>
+        <span>كافة درجات التقاضي</span>
+      </div>
+      <div class="pillar">
+        <strong>استشارات مؤسسية</strong>
+        <span>شركات • عقود • تحكيم</span>
+      </div>
+      <div class="pillar">
+        <strong>سرية تامة</strong>
+        <span>التزام أخلاقي صارم</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- الشركاء -->
+  <section id="partners">
+    <div class="heading">
+      <span class="tag">القيادة القانونية</span>
+      <h2>الشركاء المؤسسون</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="grid-2">
+      <article class="card">
+        <span class="chip">شريك مؤسس</span>
+        <h3>المحامي الأستاذ عبد الله وهيب العمري</h3>
+        <p>إدارة الملفات القانونية، إعداد الاستشارات والمذكرات، ومتابعة القضايا والشركات بدقة وحزم.</p>
+        <div class="partner-foot">
+          <span class="phone">0797223034</span>
+          <button type="button" class="btn-sm btn-copy" onclick="copyPhone('0797223034')">نسخ</button>
+          <a class="btn-sm btn-navy" href="tel:+962797223034">اتصال</a>
+          <a class="btn-sm btn-wa" href="https://wa.me/962797223034" target="_blank" rel="noopener">واتساب</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="chip">شريك مؤسس</span>
+        <h3>المحامي الأستاذ سعيد أسعد النواصره</h3>
+        <p>الترافع أمام المحاكم، الدفاع الجنائي والمدني، ومتابعة الطعون والإجراءات التنفيذية.</p>
+        <div class="partner-foot">
+          <span class="phone">0797932327</span>
+          <button type="button" class="btn-sm btn-copy" onclick="copyPhone('0797932327')">نسخ</button>
+          <a class="btn-sm btn-navy" href="tel:+962797932327">اتصال</a>
+          <a class="btn-sm btn-wa" href="https://wa.me/962797932327" target="_blank" rel="noopener">واتساب</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- مجالات الاختصاص -->
+  <section id="practice">
+    <div class="heading">
+      <span class="tag">الخدمات القانونية</span>
+      <h2>مجالات الاختصاص</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="grid-3">
+      <article class="card">
+        <h3>القانون الجنائي والدفاع الجزائي</h3>
+        <p>الدفاع في الجنايات والجنح، حضور جلسات الضبط والتحقيق، طلبات الكفالة، والطعن في الأحكام الجزائية.</p>
+      </article>
+
+      <article class="card">
+        <h3>القضايا المدنية والتجارية</h3>
+        <p>صياغة ومراجعة العقود، المنازعات التجارية، التعويضات، والمطالبات المالية وتحصيل الحقوق.</p>
+      </article>
+
+      <article class="card">
+        <h3>القضايا الشرعية والأسرية</h3>
+        <p>الأحوال الشخصية، النفقة والحضانة، إثبات الحقوق، وتقسيم التركات وفق الأصول القانونية.</p>
+      </article>
+
+      <article class="card">
+        <h3>الشركات والاستثمار</h3>
+        <p>تأسيس الشركات، إعداد الأنظمة الداخلية والاتفاقيات، والحوكمة والامتثال القانوني المستمر.</p>
+      </article>
+
+      <article class="card">
+        <h3>العقود والتحكيم</h3>
+        <p>إعداد العقود التجارية، تسوية النزاعات بالطرق البديلة، والتمثيل أمام هيئات التحكيم.</p>
+      </article>
+
+      <article class="card">
+        <h3>التنفيذ والطعون</h3>
+        <p>متابعة دوائر التنفيذ، وحجز الأموال، وتقديم لوائح الاستئناف والتمييز ضمن المدد القانونية.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- منهجية العمل -->
+  <section id="ethos">
+    <div class="ethos">
+      <div class="heading" style="margin-bottom: 12px;">
+        <span class="tag">معايير الأداء</span>
+        <h2 style="color:#fff;">منهجيتنا في حماية حقوق الموكلين</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="ethos-grid">
+        <div class="ethos-item">
+          <strong>01. دراسة قانونية معمقة</strong>
+          <p>تحليل الوقائع والبينات والسوابق القضائية قبل رسم الاستراتيجية الدفاعية.</p>
+        </div>
+        <div class="ethos-item">
+          <strong>02. صياغة وحضور حازم</strong>
+          <p>مذكرات محكمة وترافع واضح أمام المحاكم والجهات المختصة.</p>
+        </div>
+        <div class="ethos-item">
+          <strong>03. شفافية واطلاع مستمر</strong>
+          <p>إبقاء الموكل على اطلاع بمستجدات ملفه ومواعيد الجلسات والقرارات.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- التواصل والعنوان -->
+  <section id="contact">
+    <div class="heading">
+      <span class="tag">تواصل معنا</span>
+      <h2>طلب استشارة وموقع المكتب</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="contact-grid">
+      <form class="panel" id="consultForm">
+        <h3>إرسال ملخص استشارة عبر واتساب</h3>
+        <div class="field">
+          <label for="clientName">الاسم الكامل</label>
+          <input id="clientName" type="text" required placeholder="أدخل اسمك" />
+        </div>
+        <div class="field">
+          <label for="lawyerSelect">توجيه الطلب إلى</label>
+          <select id="lawyerSelect">
+            <option value="962797223034">المحامي الأستاذ عبد الله وهيب العمري (0797223034)</option>
+            <option value="962797932327">المحامي الأستاذ سعيد أسعد النواصره (0797932327)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="caseType">نوع القضية</label>
+          <select id="caseType">
+            <option value="القانون الجنائي">القانون الجنائي</option>
+            <option value="مدني وتجاري">مدني وتجاري</option>
+            <option value="شرعي وأسري">شرعي وأسري</option>
+            <option value="شركات وعقود">شركات وعقود</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="summary">ملخص مختصر (تجنّب إرسال وثائق سرية أولية)</label>
+          <textarea id="summary" rows="4" required placeholder="اكتب ملخصاً موجزاً لموضوع الاستشارة..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold" style="width:100%;">فتح واتساب وإرسال الملخص</button>
+      </form>
+
+      <div class="panel">
+        <h3>بيانات المكتب</h3>
+        <div class="info-item">
+          <strong>العنوان</strong>
+          <span>إربد – الحي الشرقي – دوار الدرة – مجمع مرجان التجاري – الطابق 3 – مكتب 4</span>
+        </div>
+        <div class="info-item">
+          <strong>أوقات الاستقبال</strong>
+          <span>الأحد – الخميس، من 9:00 صباحاً حتى 4:00 مساءً (المواعيد العاجلة بالتنسيق المسبق)</span>
+        </div>
+        <div class="info-item">
+          <strong>المحامي الأستاذ عبد الله وهيب العمري</strong>
+          <span dir="ltr">0797223034</span>
+        </div>
+        <div class="info-item">
+          <strong>المحامي الأستاذ سعيد أسعد النواصره</strong>
+          <span dir="ltr">0797932327</span>
+        </div>
+        <div style="margin-top:16px;">
+          <a href="https://maps.app.goo.gl/CwGe9JdY4sfcLMsj7?g_st=ic" target="_blank" rel="noopener" class="btn btn-outline" style="width:100%;">
+            فتح موقع المكتب على Google Maps
+          </a>
+        </div>
+        <div class="notice">
+          تنويه قانوني: المحتوى تعريفي عام، ولا يُعد التواصل عبر الموقع أو واتساب توكيلاً رسمياً أو إنشاءً لعلاقة وكالة قبل الاتفاق المباشر وتوقيع عقد الوكالة.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    جميع الحقوق محفوظة &copy; 2026 – <strong>المحاميان عبد الله وهيب العمري وسعيد أسعد النواصره</strong>
+  </footer>
+
+  <button type="button" class="to-top" id="toTopBtn" aria-label="العودة للأعلى">↑</button>
+  <div class="toast" id="toastMsg" role="status" aria-live="polite"></div>
+
+  <script>
+    function showToast(message) {
+      const toast = document.getElementById("toastMsg");
+      toast.textContent = message;
+      toast.classList.add("show");
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => toast.classList.remove("show"), 2200);
+    }
+
+    function copyPhone(number) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(number).then(() => showToast("تم نسخ الرقم: " + number));
+      } else {
+        showToast("الرقم: " + number);
+      }
+    }
+
+    document.getElementById("consultForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("clientName").value.trim();
+      const phone = document.getElementById("lawyerSelect").value;
+      const type = document.getElementById("caseType").value;
+      const summary = document.getElementById("summary").value.trim();
+
+      const text =
+        `السلام عليكم، أنا ${name}.\n` +
+        `نوع الاستشارة: ${type}\n` +
+        `الملخص: ${summary}`;
+
+      const url = `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
+      window.open(url, "_blank", "noopener");
+    });
+
+    const toTopBtn = document.getElementById("toTopBtn");
+    window.addEventListener("scroll", () => {
+      toTopBtn.classList.toggle("show", window.scrollY > 420);
+    }, { passive: true });
+    toTopBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  </script>
+</body>
+</html>
